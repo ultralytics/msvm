@@ -355,10 +355,10 @@ end
 f0_1gray = fcnimwarp(f0.gray,cam.KLT.Ixy,itform,tform); %frame 0 aligned to frame 1
 
 tf = projective2d(itform);
-Rin = imref2d(size(f0.gray));
-%Rin.XWorldLimits = Rin.XWorldLimits-mean(Rin.XWorldLimits);
-%Rin.YWorldLimits = Rin.YWorldLimits-mean(Rin.YWorldLimits);
-out = imwarp(f0.gray,Rin,tf);
+Rin = imref2d(size(f0.gray)); % codespell:ignore rin
+%Rin.XWorldLimits = Rin.XWorldLimits-mean(Rin.XWorldLimits); % codespell:ignore rin
+%Rin.YWorldLimits = Rin.YWorldLimits-mean(Rin.YWorldLimits); % codespell:ignore rin
+out = imwarp(f0.gray,Rin,tf); % codespell:ignore rin
 
 
 
